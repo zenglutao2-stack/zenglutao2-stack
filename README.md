@@ -1,26 +1,24 @@
-# Hi, I'm zenglutao2-stack 👋
+# 你好 👋
 
-这是我在 GitHub 的个人资料库（profile repository）——它的 README 会直接展示在我的 GitHub 主页上。
+我在做手机故障自救方向的内容，也把重复的部分交给一支 Bot 团队打理。
 
-## 关于我
+## 在做什么
 
-- 🔭 目前在做：*待补充*
-- 🧰 常用工具 / 技术栈：*待补充*
-- 🌱 正在学习：*待补充*
-- 💬 想聊什么：*待补充*
+- **抖音「手机自救手册」**：手机出问题时的急救步骤，图文为主、录屏为辅。只写「低频但高后果」的题——手机丢了、进水、换机迁移这类。
+- **小红书 / 今日头条**：同一个选题改写成笔记和文章，吃搜索长尾；头条首发，其他渠道延后。
+- **自动化**：用 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 搭了一支 Bot 团队（选题、文案、视频、发布、记账），记忆与约定放在私有仓库里版本化管理。
 
-## 我的仓库
+## 仓库
 
-| 仓库 | 说明 |
-| --- | --- |
-| [zeng](https://github.com/zenglutao2-stack/zeng) | wuliaode |
-| [zenglutao2-stack](https://github.com/zenglutao2-stack/zenglutao2-stack) | 本资料库（profile README） |
+- [starter](https://github.com/zenglutao2-stack/starter)——零依赖的静态站点起步项目（暗色卡片主题、无构建步骤），试版式的最快方式。
+- 私有仓库（团队资料库、运营资产）不出现在公开列表里。
 
-## 联系方式
+## 关注
 
-- GitHub：[@zenglutao2-stack](https://github.com/zenglutao2-stack)
-- 其他方式：*待补充*
+手机维修与回收、旧设备续命、AI 工作流、把重复劳动交给工具。
 
----
+## 联系
 
-<sub>由 DSH 团队成员 Chief 创建 / 维护 · 最后更新 2026-11-14</sub>
+开 Issue 就行。
+
+_最后更新：2026-11-26_
